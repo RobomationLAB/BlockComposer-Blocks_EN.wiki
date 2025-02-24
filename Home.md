@@ -10,6 +10,6 @@ Block Composer has a large number of blocks. They are divided into the following
 - [Audio](Audio)
 - [Control](Control)
 - [Variables](Variables)
-- [Functions](Function)
+- [Functions](Functions)
  
 A Block Composer application will choose which (if any) of these default blocks are present.
