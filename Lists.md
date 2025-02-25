@@ -234,26 +234,6 @@ The make text from list block joins a list into a single text using a delimiter:
 
 In the above example, a new text is returned with the value: "311-555-2368".
 
-# Related Blocks
-
-## Printing a list
-The [print block](Text#printing-text) in the Text category can print lists. The result of the following program is the shown alert box:
-
-
-![Image](https://github.com/user-attachments/assets/b49b7d15-072c-4ea4-aa4f-bea19866e567)
-
-
-## Doing something for each item in a list
-The [for-each block](Loops#for-each) in the Loops category performs an operation on every item in a list. For example, these blocks individually print each item in the list:
-
-
-![Image](https://github.com/user-attachments/assets/013e815d-1dae-4811-aac2-c208770756fa)
-
-
-This does not remove the items from the original list.
-
-See also the examples of the [loop termination blocks](Loops#loop-termination-blocks).
-
 # List Order  
 A block that allows you to change the order of list elements.  
 
@@ -287,3 +267,24 @@ The example below reverses the sorted `sortLetters` list to create a `[gamma, be
 
 
 ![Image](https://github.com/user-attachments/assets/38f2dcde-dbe7-4059-a7d3-09e8b75aadc3)
+
+
+# Related Blocks
+
+## Printing a list
+The [print block](Text#printing-text) in the Text category can print lists. The result of the following program is the shown alert box:
+
+
+![Image](https://github.com/user-attachments/assets/b49b7d15-072c-4ea4-aa4f-bea19866e567)
+
+
+## Doing something for each item in a list
+The [for-each block](Loops#for-each) in the Loops category performs an operation on every item in a list. For example, these blocks individually print each item in the list:
+
+
+![Image](https://github.com/user-attachments/assets/013e815d-1dae-4811-aac2-c208770756fa)
+
+
+This does not remove the items from the original list.
+
+See also the examples of the [loop termination blocks](Loops#loop-termination-blocks).
