@@ -1,6 +1,5 @@
-Welcome to the BlockComposer-Blocks_EN wiki!
 # Block Composer Wiki
-Block Composer has a large number of blocks. They are divided into the following categories:
+[Block Composer](https://robomationlab.com/BlockComposer) has a large number of blocks. They are divided into the following categories:
 - [Logic](Logic) (including [If/Else](IfElse))
 - [Loops](Loops)
 - [Math](Math)
@@ -11,5 +10,3 @@ Block Composer has a large number of blocks. They are divided into the following
 - [Control](Control)
 - [Variables](Variables)
 - [Functions](Functions)
- 
-A Block Composer application will choose which (if any) of these default blocks are present.
