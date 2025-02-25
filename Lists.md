@@ -253,3 +253,37 @@ The [for-each block](Loops#for-each) in the Loops category performs an operation
 This does not remove the items from the original list.
 
 See also the examples of the [loop termination blocks](Loops#loop-termination-blocks).
+
+# List Order  
+A block that allows you to change the order of list elements.  
+
+## Sort
+A **sort block** that arranges list elements based on a chosen criterion.
+Lists can be sorted numerically or alphabetically, and you can choose between ascending and descending order.
+Additionally, when sorting alphabetically, you can ignore case sensitivity.
+
+
+![Image](https://github.com/user-attachments/assets/7378ccbe-2d4e-4399-9cd2-39e6b9be9cf8)
+
+![Image](https://github.com/user-attachments/assets/9519da0c-9459-4b2f-9d6a-042ae1de2b95)
+
+
+The example below sorts the `[gamma, beta, alpha]` list **in alphabetical ascending order** to create the `sortLetters` list.  
+
+
+![Image](https://github.com/user-attachments/assets/b84bb689-e902-4fba-958c-534ba9e1b4cd)
+
+
+The output is `[alpha, beta, gamma]`.  
+
+## Reverse 
+A block that **reverses the order** of list elements.  
+
+
+![Image](https://github.com/user-attachments/assets/19d06ad1-5131-4d3d-aea1-923ae539e995)
+
+
+The example below reverses the sorted `sortLetters` list to create a `[gamma, beta, alpha]` list.  
+
+
+![Image](https://github.com/user-attachments/assets/38f2dcde-dbe7-4059-a7d3-09e8b75aadc3)
