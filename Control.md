@@ -73,21 +73,3 @@ The following example displays random variable values as a red graph.
 
 
 ![Image](https://github.com/user-attachments/assets/3381fcc8-e661-40c8-9079-e8c04e0e53d5)
-
-
-## Comment  
-The **Comment** block allows adding **explanations** to the code without affecting execution.  
-Using comments improves **code readability** and makes maintenance easier.  
-
-
-![Image](https://github.com/user-attachments/assets/a6f70340-d499-434b-9704-9a3a95277dc7)
-
-![Image](https://github.com/user-attachments/assets/2c36c017-1417-4b88-aa04-7ff3563e85d1)
-
-
-## Exit  
-The **Exit** block immediately **stops program execution** and refreshes the page, resetting it to its initial state.  
-It is useful for implementing forced exit conditions.  
-
-
-![Image](https://github.com/user-attachments/assets/0d0c654f-3fc5-4163-a8be-c1a0bc9d60b7)
