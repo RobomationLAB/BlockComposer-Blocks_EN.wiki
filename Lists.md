@@ -211,7 +211,21 @@ It inserts a new item into the list at the specified location, before the item p
 3. The word "you're" is inserted at the beginning of the list. The final value of words is ["You're", "very", "very", "good"].
 
 
-![Image](https://github.com/user-attachments/assets/afe962b2-53fc-45a3-b626-80d0ef8c974e)
+![Image](https://github.com/user-attachments/assets/afe962b2-53fc-45a3-b626-80d0ef8c974e)  
+
+# Replace value and return list
+The **in list ... get list replace ... to** block replaces the item at the specified index with another item and return the entire list.
+
+<img width="533" height="221" alt="" src="https://github.com/user-attachments/assets/fd48475c-8467-49e6-9384-5ff8e4b5c5fa" />  
+
+For the meaning of each of the dropdown options, see the [previous section](Lists#getting-items-from-a-list).  
+  
+The following example does three things:
+1. The list **words** is created with 3 items: ["very", "very", "very"].
+2. The new list of which third item in the list is replaced to "good" is returned, and assigns the list to a new variable **list**.
+3. The value of **list** is ["very", "very", "good"]. The value of **words** does not change.
+   
+<img width="648" height="105" alt="" src="https://github.com/user-attachments/assets/2f8eae85-975b-4846-96bf-28bf43ff445e" />    
 
 
 # Splitting strings and joining lists
